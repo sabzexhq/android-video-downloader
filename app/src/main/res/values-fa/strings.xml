@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">دانلودر ویدیو</string>
+    <string name="nav_home">خانه</string>
+    <string name="nav_downloads">دانلودها</string>
+    <string name="nav_settings">تنظیمات</string>
+
+    <string name="paste_link_title">لینک را بچسبانید</string>
+    <string name="hero_subtitle">از یوتیوب، اینستاگرام، تیک‌تاک، ایکس و …</string>
+    <string name="url_hint">لینک ویدیو یا عکس را اینجا بچسبانید</string>
+    <string name="paste">چسباندن</string>
+    <string name="clear">پاک کردن</string>
+    <string name="fetch_link">دریافت لینک</string>
+    <string name="checking">در حال بررسی…</string>
+    <string name="supported_platforms">پلتفرم‌های پشتیبانی‌شده</string>
+    <string name="link_found_paste">لینک یافت شد — چسباندن؟</string>
+    <string name="empty_title">هنوز چیزی دانلود نکرده‌اید</string>
+    <string name="empty_body">لینک یک ویدیو یا عکس را بچسبانید تا شروع کنیم</string>
+    <string name="paste_link_cta">چسباندن لینک</string>
+    <string name="link_not_supported">این لینک پشتیبانی نمی‌شود</string>
+    <string name="link_invalid">لینک معتبر نیست</string>
+
+    <string name="fetching_info">در حال دریافت اطلاعات…</string>
+    <string name="fetch_error">خطا در دریافت لینک</string>
+    <string name="retry">دوباره تلاش کنید</string>
+    <string name="error_private">این محتوا خصوصی یا حذف شده است</string>
+    <string name="error_no_internet">اتصال اینترنت را بررسی کنید</string>
+    <string name="error_server_busy">سرور شلوغ است؛ چند لحظه دیگر تلاش کنید</string>
+
+    <string name="download">دانلود</string>
+    <string name="quality">کیفیت…</string>
+    <string name="quick_download">دانلود سریع</string>
+    <string name="copy_link">کپی لینک</string>
+    <string name="open_in_browser">باز کردن در مرورگر</string>
+    <string name="photo">عکس</string>
+    <string name="video">ویدیو</string>
+    <string name="more_items">+%1$d مورد دیگر</string>
+
+    <string name="choose_quality">انتخاب کیفیت</string>
+    <string name="section_video">ویدیو</string>
+    <string name="section_audio_only">فقط صدا</string>
+    <string name="section_photo">عکس</string>
+    <string name="recommended">پیشنهادی</string>
+    <string name="best">بهترین</string>
+    <string name="no_audio">بدون صدا</string>
+    <string name="original">اصلی</string>
+    <string name="large">بزرگ</string>
+    <string name="medium">متوسط</string>
+    <string name="total_size">مجموع: %1$s مگابایت</string>
+    <string name="no_qualities">کیفیتی یافت نشد</string>
+
+    <string name="active">فعال</string>
+    <string name="completed">تکمیل‌شده</string>
+    <string name="active_downloads">دانلود فعال</string>
+    <string name="pause_all">توقف همه</string>
+    <string name="cancel_all">لغو همه</string>
+    <string name="no_active_downloads">دانلودی در حال انجام نیست</string>
+    <string name="go_home">رفتن به خانه</string>
+    <string name="today">امروز</string>
+    <string name="yesterday">دیروز</string>
+    <string name="seconds_left">%1$d ثانیه مانده</string>
+    <string name="minutes_left">%1$d دقیقه مانده</string>
+    <string name="paused">متوقف شده</string>
+    <string name="waiting">در انتظار</string>
+    <string name="failed">ناموفق</string>
+    <string name="download_complete">دانلود کامل شد</string>
+    <string name="open">باز کردن</string>
+    <string name="share">اشتراک‌گذاری</string>
+    <string name="delete">حذف</string>
+    <string name="details">جزئیات</string>
+    <string name="deleted">حذف شد</string>
+    <string name="undo">بازگشت</string>
+    <string name="delete_confirm_title">آیا مطمئن هستید؟</string>
+    <string name="delete_confirm_body">این فایل برای همیشه حذف می‌شود</string>
+    <string name="cancel">لغو</string>
+    <string name="confirm">تأیید</string>
+    <string name="search_downloads">جستجو در دانلودها…</string>
+    <string name="no_downloads_yet">هنوز دانلودی ندارید</string>
+    <string name="first_download">اولین دانلود</string>
+    <string name="download_again">دانلود دوباره</string>
+    <string name="downloading">در حال دانلود…</string>
+
+    <string name="notification_channel_downloads">دانلودها</string>
+
+    <string name="appearance">ظاهر</string>
+    <string name="theme">تم</string>
+    <string name="theme_system">سیستم</string>
+    <string name="theme_light">روشن</string>
+    <string name="theme_dark">تیره</string>
+    <string name="dynamic_color">رنگ پویا</string>
+    <string name="dynamic_color_summary">رنگ‌ها از تصویر زمینه گرفته می‌شوند</string>
+    <string name="language">زبان</string>
+    <string name="downloads_section">دانلود</string>
+    <string name="save_folder">پوشه ذخیره</string>
+    <string name="default_quality">کیفیت پیش‌فرض</string>
+    <string name="wifi_only">فقط با وای‌فای دانلود کن</string>
+    <string name="quick_download_setting">دانلود سریع بدون انتخاب کیفیت</string>
+    <string name="about">درباره</string>
+    <string name="version">نسخه</string>
+    <string name="privacy">حریم خصوصی</string>
+    <string name="feedback">بازخورد</string>
+    <string name="privacy_text">لینک‌ها فقط برای دانلود استفاده می‌شوند؛ حسابی لازم نیست و چیزی ردیابی نمی‌شود.</string>
+    <string name="remove_ads">حذف تبلیغات</string>
+    <string name="watch_ad_free">تماشای تبلیغ — ۲۴ ساعت بدون تبلیغ</string>
+    <string name="ads_removed">تبلیغات حذف شد — ممنون!</string>
+    <string name="ad_free_until">بدون تبلیغ تا %1$s</string>
+    <string name="cobalt_url">آدرس سرور Cobalt (اختیاری)</string>
+    <string name="cobalt_url_summary">نمونه Cobalt شخصی که به‌عنوان رزولور پشتیبان استفاده می‌شود</string>
+
+    <string name="onboarding_1_title">لینک را بچسبانید</string>
+    <string name="onboarding_1_body">لینک هر ویدیو یا عکسی را از هر برنامه‌ای به اشتراک بگذارید یا بچسبانید</string>
+    <string name="onboarding_2_title">کیفیت را انتخاب کنید</string>
+    <string name="onboarding_2_body">ویدیو، فقط صدا یا عکس — با همان کیفیتی که می‌خواهید</string>
+    <string name="onboarding_3_title">در گالری شما ذخیره می‌شود</string>
+    <string name="onboarding_3_body">فایل‌ها مستقیم در پوشه دانلود گوشی ذخیره می‌شوند</string>
+    <string name="skip">رد کردن</string>
+    <string name="next">بعدی</string>
+    <string name="start">شروع</string>
+
+    <string name="download_started">دانلود شروع شد</string>
+    <string name="download_failed">دانلود ناموفق بود</string>
+    <string name="copied">کپی شد</string>
+    <string name="size_mb">%1$.1f مگابایت</string>
+    <string name="size_kb">%1$d کیلوبایت</string>
+    <string name="size_gb">%1$.1f گیگابایت</string>
+    <string name="speed_mbs">%1$.1f مگابایت/ثانیه</string>
+</resources>

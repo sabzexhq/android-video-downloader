@@ -1,0 +1,46 @@
+package app.videodownloader.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Light theme — seed green #1B9E5B, hand-tuned M3 roles (see research/ui-ux.md §5.1).
+val PrimaryLight = Color(0xFF177245)
+val OnPrimaryLight = Color(0xFFFFFFFF)
+val PrimaryContainerLight = Color(0xFFA9F0C6)
+val OnPrimaryContainerLight = Color(0xFF00210F)
+val SecondaryLight = Color(0xFF4E6355)
+val SecondaryContainerLight = Color(0xFFD1E8D9)
+val TertiaryLight = Color(0xFF3A6B4F)
+val ErrorLight = Color(0xFFBA1A1A)
+val ErrorContainerLight = Color(0xFFFFDAD6)
+val BackgroundLight = Color(0xFFF7FBF6)
+val SurfaceLight = Color(0xFFF7FBF6)
+val SurfaceContainerLowLight = Color(0xFFEFF5EF)
+val SurfaceContainerLight = Color(0xFFE9EFEA)
+val SurfaceContainerHighLight = Color(0xFFE3EAE4)
+val OnSurfaceLight = Color(0xFF191C1A)
+val OnSurfaceVariantLight = Color(0xFF404943)
+val OutlineLight = Color(0xFF72796F)
+val OutlineVariantLight = Color(0xFFC1C9BF)
+
+// Dark theme — green-tinted near-black background.
+val PrimaryDark = Color(0xFF7BDAA6)
+val OnPrimaryDark = Color(0xFF00391F)
+val PrimaryContainerDark = Color(0xFF00522F)
+val OnPrimaryContainerDark = Color(0xFFA9F0C6)
+val SecondaryDark = Color(0xFFB5CCBE)
+val SecondaryContainerDark = Color(0xFF33473A)
+val TertiaryDark = Color(0xFF8FCBA4)
+val ErrorDark = Color(0xFFFFB4AB)
+val ErrorContainerDark = Color(0xFF93000A)
+val BackgroundDark = Color(0xFF0E1512)
+val SurfaceDark = Color(0xFF0E1512)
+val SurfaceContainerLowDark = Color(0xFF151D19)
+val SurfaceContainerDark = Color(0xFF1A221D)
+val SurfaceContainerHighDark = Color(0xFF242E28)
+val OnSurfaceDark = Color(0xFFE2E7E3)
+val OnSurfaceVariantDark = Color(0xFFBFC9C1)
+val OutlineDark = Color(0xFF8A938A)
+val OutlineVariantDark = Color(0xFF404943)
+
+val WarningLight = Color(0xFFB26A00)
+val WarningDark = Color(0xFFFFB95E)
